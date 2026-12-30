@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "global_spectator_vc",
+  "version": "1.0.1+1.20.1-unofficial.1",
+  "name": "Global Spectator Voice Chat (UNOFFICIAL)",
+  "description": "An addon for Simple Voice Chat that makes all spectators hear each other globally.",
+  "authors": [
+    "DaXcess"
+  ],
+  "contact": {
+    "sources": "https://github.com/JustHari01/Global-Spectator-Voice-Chat-1.20.1-Fabric-Backport"
+  },
+  "license": "MIT",
+  "icon": "assets/spectator-chat/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "io.daxcess.spectatorchat.SpectatorChatFabric"
+    ],
+    "voicechat": [
+      "io.daxcess.spectatorchat.SpectatorChatPlugin"
+    ]
+  },
+  "mixins": [],
+  "depends": {
+    "minecraft": "1.20.1",
+    "java": ">=17",
+    "fabricloader": ">=0.16.14",
+    "fabric-api": "*",
+    "voicechat": ">=1.20.1-2.6.7"
+  },
+  "contributors": [
+    "JustHari01"
+  ]
+}
