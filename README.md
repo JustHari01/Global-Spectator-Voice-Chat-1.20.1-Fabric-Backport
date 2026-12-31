@@ -18,4 +18,3 @@ Unofficial backport by JustHari01 of [Global Spectator Voice Chat](https://modri
 
 Run `gradle build` with JDK 21 and Gradle 8.14.3. Target Java 17. Run `java --class-path build/libs/global-spectator-vc-1.0.1+1.20.1-unofficial.1.jar tests/RoutingTest.java` to check recipient selection. This test does not use microphones or network connections.
 
-AI tools assisted with porting, testing, icon design and documentation.
